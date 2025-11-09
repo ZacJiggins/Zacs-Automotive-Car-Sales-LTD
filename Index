@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Community Parking Watch</title>
+  <meta name="description" content="Community information about parking and vehicle activity.">
+  <meta name="robots" content="index,follow">
+  <style>
+    body {
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      height:100vh;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto;
+      background:#f6f8fa;
+    }
+    img {max-width:200px;height:auto;margin-bottom:20px}
+    h1 {font-size:1.6rem;color:#111;margin:0}
+  </style>
+</head>
+<body>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Stop_sign_light_red.svg" alt="Site logo">
+  <h1>Community Parking Watch</h1>
+</body>
+</html>
